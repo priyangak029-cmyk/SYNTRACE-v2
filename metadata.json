@@ -1,0 +1,6 @@
+{
+  "name": "SYNTRACE",
+  "description": "Multisensor anomaly detection and event tracking system for industrial telemetry, event memory, and fingerprinting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
